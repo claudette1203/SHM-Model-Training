@@ -15,7 +15,7 @@ pip install -r requirements.txt
 
 <b>Add the dataset:</b>
 
-Add the dataset file. It is expected to be called BIT_AI_assignment_data.csv and to be in the main folder. If the path is different, you can change it in the main.py script.
+Add the dataset file. It is expected to be called data.csv and to be in the main folder. If the path is different, you can change it in the main.py script.
 
 <b>Running the project</b>
 

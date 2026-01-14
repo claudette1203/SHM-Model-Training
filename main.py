@@ -18,7 +18,7 @@ def ensure_dir():
 def main():
 
     print("\n=== CLEANING DATA ===")
-    df = clean_data("BIT_AI_assignment_data.csv")
+    df = clean_data("data.csv")
 
     print("\n=== TRAINING XGBOOST (Optuna) ===")
     # xgb_model, xgb_rmse, xgb_params = train_xgboost_optuna(df)
